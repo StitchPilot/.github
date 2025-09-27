@@ -1,8 +1,9 @@
-
 # StitchPilot
 > Open hardware sewing controllers and tools — reviving robust vintage machines and enhancing modern ones.
 
 StitchPilot is a community‑driven initiative to modernize sewing with open hardware and open‑source firmware. We design smart pedals, control hubs, and sensor interfaces that retrofit existing machines—especially durable domestic/vintage models whose stock motors or pedals feel too “brutal”—for a smoother, safer, and more customizable experience.
+
+![Static Badge](https://img.shields.io/badge/AI--Assisted-Fully-brightgreen)
 
 ---
 
@@ -150,4 +151,3 @@ Track details via issues, milestones, and project boards in each repo.
 - Maintainer: Nicolas Grondin  
 - Community and open‑source contributors  
 - AI co‑assistance: see docs/AI_Contribution.md (“AI‑CoStitched” ethos)
-![Static Badge](https://img.shields.io/badge/AI--Assisted-Fully-brightgreen)
