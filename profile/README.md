@@ -150,3 +150,4 @@ Track details via issues, milestones, and project boards in each repo.
 - Maintainer: Nicolas Grondin  
 - Community and open‑source contributors  
 - AI co‑assistance: see docs/AI_Contribution.md (“AI‑CoStitched” ethos)
+![Static Badge](https://img.shields.io/badge/AI--Assisted-Fully-brightgreen)
